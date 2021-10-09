@@ -1,0 +1,22 @@
+- [ ] (frieda) As an author, posts I make can be in simple plain text
+- [ ] As an author, posts I create can link to images.
+- [ ] As an author, posts I create can be images.
+- [ ] As an author I want to make public posts.
+- [ ] As an author I want to edit public posts.
+- [ ] (Zijie) As an author, I want to post posts to my “stream”
+- [ ] As an author, I want to delete my own public posts.
+- [ ] As an author, I want to befriend local authors
+- [ ] As an author, I want to like posts that I can access
+- [ ] (xiu) As an author, I want to be able to use my web-browser to manage my profile
+- [ ] As an author, I want to be able to use my web-browser to manage/author my posts
+- [ ] As an author, comments on friend posts are private only to me the original author.
+- [ ] As an author, I want to comment on posts that I can access
+- [ ] As an author I should be able to browse the public posts of everyone
+- [ ] As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
+- [ ] As an author, when someone sends me a friends only-post I want to see the likes.
+- [ ] As an author, I want to pull in my github activity to my “stream”
+- [ ] As an author, posts I create can be private to another author
+- [ ] As an author, posts I create can be private to my friends
+- [ ] As an author, I can share other author’s public posts
+- [ ] As an author, other authors cannot modify my shared to friends post.
+- [ ] As an author, other authors cannot modify my public post
