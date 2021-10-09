@@ -1,13 +1,13 @@
-- [ ] (frieda) As an author, posts I make can be in simple plain text
+- [ ] (frieda, bingshen) As an author, posts I make can be in simple plain text
 - [ ] As an author, posts I create can link to images.
 - [ ] As an author, posts I create can be images.
 - [ ] As an author I want to make public posts.
 - [ ] As an author I want to edit public posts.
-- [ ] (Zijie) As an author, I want to post posts to my “stream”
+- [ ] (Zijie, bingshen) As an author, I want to post posts to my “stream”
 - [ ] As an author, I want to delete my own public posts.
 - [ ] As an author, I want to befriend local authors
 - [ ] As an author, I want to like posts that I can access
-- [ ] (xiu) As an author, I want to be able to use my web-browser to manage my profile
+- [ ] (xiu, xichen) As an author, I want to be able to use my web-browser to manage my profile
 - [ ] As an author, I want to be able to use my web-browser to manage/author my posts
 - [ ] As an author, comments on friend posts are private only to me the original author.
 - [ ] As an author, I want to comment on posts that I can access
